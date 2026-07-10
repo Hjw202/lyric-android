@@ -1,0 +1,10 @@
+{
+    "background": "#000000",
+    "foreground": "#ffffff",
+    "buttons": [
+        {
+            "color": "#1db954",
+            "colorPressed": "#1ed760"
+        }
+    ]
+}

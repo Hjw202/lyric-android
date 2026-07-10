@@ -1,0 +1,29 @@
+{
+  "name": "lyric-android",
+  "version": "1.0.0",
+  "description": "蓝牙歌词显示器 - Android 版",
+  "main": "main.js",
+  "scripts": {
+    "dev:h5": "uni -p h5",
+    "build:h5": "uni build -p h5",
+    "dev:app": "uni -p app",
+    "build:app": "uni build -p app"
+  },
+  "dependencies": {
+    "@dcloudio/uni-app": "3.0.0-4010120250520001",
+    "@dcloudio/uni-app-plus": "3.0.0-4010120250520001",
+    "@dcloudio/uni-components": "3.0.0-4010120250520001",
+    "@dcloudio/uni-h5": "3.0.0-4010120250520001",
+    "@dcloudio/uni-mp-weixin": "3.0.0-4010120250520001",
+    "vue": "^3.4.21",
+    "vuex": "^4.1.0"
+  },
+  "devDependencies": {
+    "@dcloudio/types": "^3.4.8",
+    "@dcloudio/uni-automator": "3.0.0-4010120250520001",
+    "@dcloudio/uni-cli-shared": "3.0.0-4010120250520001",
+    "@dcloudio/uni-stacktracey": "3.0.0-4010120250520001",
+    "@dcloudio/vite-plugin-uni": "3.0.0-4010120250520001",
+    "vite": "^5.2.8"
+  }
+}
